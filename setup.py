@@ -22,7 +22,7 @@ import subprocess
 # It is recommended to import setuptools prior to importing distutils to avoid
 # using legacy behavior from distutils.
 # https://setuptools.readthedocs.io/en/latest/history.html#v48-0-0
-from distutils.command import build
+from setuptools.command import build
 
 import setuptools
 from setuptools import find_packages, setup
